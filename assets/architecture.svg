@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="357" viewBox="0 0 860 357" role="img" aria-labelledby="title desc"><title id="title">One window supplies two aligned targets</title><desc id="desc">Selected time positions show the reconstruction and shifted targets. A lower strip illustrates recursive feedback.</desc>
+<rect x="0" y="0" width="860" height="357" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">One window supplies two aligned targets</text>
+<text x="28" y="100" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">TRAINING SLICE</text>
+<text x="211" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Each row shows selected positions in the same 30-step sequence.</text>
+<text x="28" y="140" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#172d35" text-anchor="start">Input to both branches</text>
+<rect x="240" y="116" width="80" height="35" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="280.0" y="138.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">day 1</text>
+<rect x="340" y="116" width="80" height="35" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="380.0" y="138.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">day 2</text>
+<rect x="440" y="116" width="80" height="35" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="480.0" y="138.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">day 3</text>
+<rect x="540" y="116" width="80" height="35" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="580.0" y="138.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">…</text>
+<rect x="640" y="116" width="80" height="35" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="680.0" y="138.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">day 29</text>
+<rect x="740" y="116" width="80" height="35" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="780.0" y="138.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">day 30</text>
+<text x="28" y="187" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#172d35" text-anchor="start">Reconstruct</text>
+<rect x="240" y="163" width="80" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="280.0" y="185.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">day 1</text>
+<rect x="340" y="163" width="80" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="380.0" y="185.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">day 2</text>
+<rect x="440" y="163" width="80" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="480.0" y="185.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">day 3</text>
+<rect x="540" y="163" width="80" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="580.0" y="185.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">…</text>
+<rect x="640" y="163" width="80" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="680.0" y="185.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">day 29</text>
+<rect x="740" y="163" width="80" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="780.0" y="185.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">day 30</text>
+<text x="28" y="234" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" fill="#172d35" text-anchor="start">Predict next</text>
+<rect x="240" y="210" width="80" height="35" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="280.0" y="232.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">day 2</text>
+<rect x="340" y="210" width="80" height="35" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="380.0" y="232.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">day 3</text>
+<rect x="440" y="210" width="80" height="35" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="480.0" y="232.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">day 4</text>
+<rect x="540" y="210" width="80" height="35" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="580.0" y="232.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">…</text>
+<rect x="640" y="210" width="80" height="35" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="680.0" y="232.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">day 30</text>
+<rect x="740" y="210" width="80" height="35" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="780.0" y="232.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">day 31</text>
+<path d="M28,258 L831,258" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="28" y="287" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#08685f" text-anchor="start">AT INFERENCE</text>
+<text x="28" y="318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="650" fill="#172d35" text-anchor="start">Observed window</text>
+<polyline points="192.00,312.00 242.00,312.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="242.00,312.00 234.00,308.00 234.00,316.00" fill="#08685f"/>
+<text x="256" y="318" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="650" fill="#172d35" text-anchor="start">Predict one high</text>
+<polyline points="408.00,312.00 460.00,312.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="460.00,312.00 452.00,308.00 452.00,316.00" fill="#08685f"/>
+<text x="475" y="318" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="650" fill="#a84025" text-anchor="start">Append prediction, drop oldest day</text>
+<text x="475" y="343" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#46616a" text-anchor="start">Repeat 15 times for the recursive evaluation.</text>
+</svg>

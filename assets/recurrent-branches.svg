@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="272" viewBox="0 0 860 272" role="img" aria-labelledby="title desc"><title id="title">Two independently trained encoder–decoder paths</title><desc id="desc">Each encoder passes all thirty hidden outputs to its own decoder. Both output sequences are supervised during training.</desc>
+<rect x="0" y="0" width="860" height="272" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">Two independently trained encoder–decoder paths</text>
+<rect x="26" y="128" width="165" height="59" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="108.5" y="156.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">Daily highs</text>
+<text x="108.5" y="176.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">30 × 1</text>
+<polyline points="191.00,157.00 214.00,157.00 214.00,117.00 242.00,117.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="242.00,117.00 234.00,113.00 234.00,121.00" fill="#08685f"/>
+<polyline points="214.00,157.00 214.00,207.00 242.00,207.00" fill="none" stroke="#a84025" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="242.00,207.00 234.00,203.00 234.00,211.00" fill="#a84025"/>
+<rect x="244" y="88" width="141" height="58" rx="7" fill="#dceee6" stroke="none"/>
+<text x="314.5" y="116.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">LSTM encoder</text>
+<text x="314.5" y="136.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">1 → 32</text>
+<polyline points="385.00,117.00 483.00,117.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="483.00,117.00 475.00,113.00 475.00,121.00" fill="#08685f"/>
+<text x="434" y="105" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#46616a" text-anchor="middle">30 × 32</text>
+<rect x="485" y="88" width="148" height="58" rx="7" fill="#dceee6" stroke="none"/>
+<text x="559.0" y="116.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">LSTM decoder</text>
+<text x="559.0" y="136.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">32 → 1</text>
+<polyline points="633.00,117.00 668.00,117.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="668.00,117.00 660.00,113.00 660.00,121.00" fill="#08685f"/>
+<text x="680" y="114" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="650" fill="#08685f" text-anchor="start">Reconstruct</text>
+<text x="680" y="135" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="start">30 scalar outputs</text>
+<rect x="244" y="179" width="141" height="58" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="314.5" y="207.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">LSTM encoder</text>
+<text x="314.5" y="227.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">1 → 32</text>
+<polyline points="385.00,208.00 483.00,208.00" fill="none" stroke="#a84025" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="483.00,208.00 475.00,204.00 475.00,212.00" fill="#a84025"/>
+<text x="434" y="196" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#46616a" text-anchor="middle">30 × 32</text>
+<rect x="485" y="179" width="148" height="58" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="559.0" y="207.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">LSTM decoder</text>
+<text x="559.0" y="227.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">32 → 1</text>
+<polyline points="633.00,208.00 668.00,208.00" fill="none" stroke="#a84025" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="668.00,208.00 660.00,204.00 660.00,212.00" fill="#a84025"/>
+<text x="680" y="205" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="650" fill="#a84025" text-anchor="start">Forecast</text>
+<text x="680" y="226" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="start">30 scalar outputs</text>
+</svg>
