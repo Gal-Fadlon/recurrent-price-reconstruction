@@ -2,7 +2,7 @@
 
 A 30-day price window supplies two targets. One recurrent branch reconstructs the observed window. A second learns the same sequence shifted forward by one day. The experiment measures how much of the reconstruction quality carries over to an unseen next observation.
 
-![Original 15-step rollout against the observed price sequence](assets/recursive-forecast.png)
+![Original training losses, reconstructions and next-day predictions](assets/joint-reconstruction.png)
 
 ## Temporal holdout
 
